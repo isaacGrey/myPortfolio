@@ -324,7 +324,7 @@ export const projects = [
     type: 'SAAS / ENTERPRISE INTEGRATIONS',
     categories: ['SAAS', 'WEB', 'ENTERPRISE', 'INTEGRATIONS'],
     title: 'EMBM eFiscal',
-    description: 'Philippine electronic invoicing SaaS developed by EMBM Services OPC to support invoice issuance and delivery, tax configuration, secure invoice records, accounting integration workflows, and BIR e-Invoicing readiness.',
+    description: 'Philippine electronic invoicing SaaS designed to support invoice issuance and delivery, tax configuration, secure invoice records, accounting integration workflows, and BIR e-Invoicing readiness.',
     challenge: 'Help businesses prepare for electronic invoicing while continuing to use their existing accounting software.',
     delivered: 'Development workflows for subscriber onboarding, invoice and credit memo preparation, document records, Save & Send credits, field mapping, mock accounting synchronization, reconciliation, and internal BIR reporting preparation.',
     details: {
