@@ -1,5 +1,3 @@
-import { efiscalCover, efiscalScreenshots } from './efiscalAssets.js';
-
 // Edit this file to update all public-facing profile, work and skill content.
 // Role positioning is aspirational: professional titles and project statuses follow the resume.
 export const profile = {
@@ -317,9 +315,18 @@ export const projects = [
     icon: 'wallet',
   },
   {
-    cover: efiscalCover,
+    cover: '/projects/embm-efiscal/01-homepage.png',
     coverPosition: 'center top',
-    screenshots: efiscalScreenshots,
+    screenshots: [
+      { src: '/projects/embm-efiscal/02-invoice-workstation.png', alt: 'Sales invoice workstation', caption: 'Sales invoice creation and calculation' },
+      { src: '/projects/embm-efiscal/03-issued-invoice.png', alt: 'Issued invoice document viewer', caption: 'Committed development invoice record' },
+      { src: '/projects/embm-efiscal/04-accounting-reconciliation.png', alt: 'Accounting reconciliation workspace', caption: 'Accounting reconciliation' },
+      { src: '/projects/embm-efiscal/05-integration-marketplace.png', alt: 'Integration marketplace', caption: 'Planned connectors and development integration workflows' },
+      { src: '/projects/embm-efiscal/06-field-mapping.png', alt: 'Field mapping workspace', caption: 'Accounting field mapping' },
+      { src: '/projects/embm-efiscal/07-reporting-preparation.png', alt: 'BIR reporting preparation', caption: 'Internal reporting evidence preparation' },
+      { src: '/projects/embm-efiscal/08-production-readiness.png', alt: 'Production readiness controls', caption: 'Production readiness and regulatory safeguards' },
+      { src: '/projects/embm-efiscal/09-mobile-invoice-workstation.png', alt: 'Mobile invoice workstation', caption: 'Responsive mobile invoice workflow' },
+    ],
     number: '14',
     type: 'SAAS / ENTERPRISE INTEGRATIONS',
     categories: ['SAAS', 'WEB', 'ENTERPRISE', 'INTEGRATIONS'],
