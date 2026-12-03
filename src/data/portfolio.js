@@ -1,3 +1,5 @@
+import { efiscalCover, efiscalScreenshots } from './efiscalAssets.js';
+
 // Edit this file to update all public-facing profile, work and skill content.
 // Role positioning is aspirational: professional titles and project statuses follow the resume.
 export const profile = {
@@ -312,6 +314,31 @@ export const projects = [
     stack: ['Point of Sale', 'Inventory Management', 'Sales Reporting'],
     href: 'https://stratify-pos-demo.vercel.app/',
     action: 'View demo',
+    icon: 'wallet',
+  },
+  {
+    cover: efiscalCover,
+    coverPosition: 'center top',
+    screenshots: efiscalScreenshots,
+    number: '14',
+    type: 'SAAS / ENTERPRISE INTEGRATIONS',
+    categories: ['SAAS', 'WEB', 'ENTERPRISE', 'INTEGRATIONS'],
+    title: 'EMBM eFiscal',
+    description: 'Philippine electronic invoicing SaaS developed by EMBM Services OPC to support invoice issuance and delivery, tax configuration, secure invoice records, accounting integration workflows, and BIR e-Invoicing readiness.',
+    challenge: 'Help businesses prepare for electronic invoicing while continuing to use their existing accounting software.',
+    delivered: 'Development workflows for subscriber onboarding, invoice and credit memo preparation, document records, Save & Send credits, field mapping, mock accounting synchronization, reconciliation, and internal BIR reporting preparation.',
+    details: {
+      highlights: [
+        'Email verification, customer accounts, subscriber workspaces, and role-based access.',
+        'Sales invoice and credit memo workstations, committed document records, and development PDF delivery.',
+        'Save & Send credit wallet and simulated subscription checkout.',
+        'Integration marketplace, mock connectors, field mapping, synchronization, and reconciliation.',
+        'Internal BIR reporting evidence and regulatory readiness controls; live BIR submission is disabled pending formal authorization.',
+      ],
+    },
+    stack: ['React', 'TypeScript', 'ASP.NET Core / .NET 10', 'PostgreSQL', 'EF Core', 'REST APIs', 'Tailwind CSS'],
+    status: 'In development · Live integrations and BIR transmission pending',
+    note: 'No live demo available',
     icon: 'wallet',
   },
 ];
