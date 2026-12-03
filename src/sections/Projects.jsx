@@ -46,7 +46,7 @@ export default function Projects() {
               <ProjectCover key={project.cover || project.number} project={project} Icon={Icon} />
               <button type="button" className="project-card-open"
                 onClick={() => setSelectedProject(project)}
-                aria-label={`View full details and screenshots for ${project.title}`} />
+                aria-label={`View full details for ${project.title}`} />
               <div className="project-card-top">
                 <div className="project-icon-wrap"><Icon size={19} strokeWidth={1.5} /></div>
                 <span className="project-number">{project.number}</span>

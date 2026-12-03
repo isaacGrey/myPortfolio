@@ -20,7 +20,7 @@ export default function ProjectModal({ project, Icon, onClose }) {
   const screenshots = (project.screenshots || [])
     .map((item) => typeof item === 'string' ? { src: item } : item)
     .filter((item) => item?.src);
-  const hasGallery = screenshots.length > 0;
+  const hasGallery = screenshots.length > 1;
   const activeImage = screenshots[selectedImage] ?? screenshots[0];
 
   // Restore keyboard focus and page scrolling when the dialog is closed.
